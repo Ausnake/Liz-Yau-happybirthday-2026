@@ -1,0 +1,137 @@
+import img1 from "@assets/1_1781102979533.jpg";
+import img2 from "@assets/2_1781102979533.jpg";
+import img3 from "@assets/3_1781102979533.jpg";
+import img4 from "@assets/4_1781102979533.jpg";
+import img5 from "@assets/5_1781102979534.jpg";
+import img6 from "@assets/6_1781102979534.jpg";
+import img7 from "@assets/7_1781102979534.jpg";
+import img8 from "@assets/8_1781102979534.jpg";
+import img9 from "@assets/9_1781102979534.jpg";
+import img10 from "@assets/10_1781102979534.jpg";
+
+export interface Character {
+  name: string;
+  level: number;
+  hp: number;
+  maxHp: number;
+  image: string;
+  stats: { label: string; value: number; max: number; color: string }[];
+  class: string;
+  title: string;
+}
+
+export interface Creature {
+  id: string;
+  name: string;
+  image: string;
+  isGif: boolean;
+  type: string;
+  desc: string;
+}
+
+export interface Item {
+  id: string;
+  name: string;
+  image: string;
+  isGif: boolean;
+  rarity: string;
+  desc: string;
+}
+
+export const character: Character = {
+  name: "Liz Yau",
+  level: 29,
+  hp: 100,
+  maxHp: 100,
+  image: img1,
+  class: "冒險家",
+  title: "★ 多重駕照持有者 ★",
+  stats: [
+    { label: "STR", value: 88, max: 100, color: "#e87e7e" },
+    { label: "DEX", value: 75, max: 100, color: "#7ec87e" },
+    { label: "INT", value: 92, max: 100, color: "#7eaee8" },
+    { label: "CHR", value: 95, max: 100, color: "#f4a7c7" },
+    { label: "LCK", value: 80, max: 100, color: "#f5d76e" },
+  ],
+};
+
+export const mounts: Creature[] = [
+  {
+    id: "qiuqiu",
+    name: "球球",
+    image: img2,
+    isGif: false,
+    type: "坐騎",
+    desc: "圓滾滾的小鳥夥伴，載著主人飛翔於像素天際",
+  },
+  {
+    id: "baobao",
+    name: "包包",
+    image: img3,
+    isGif: false,
+    type: "坐騎",
+    desc: "黑白花紋的豚鼠夥伴，奔跑速度出乎意料地快",
+  },
+];
+
+export const companions: Creature[] = [
+  {
+    id: "bigear",
+    name: "大耳狗",
+    image: img4,
+    isGif: false,
+    type: "精靈",
+    desc: "藍白色的夢幻小狗，耳朵超大，帶來好運與魔力",
+  },
+  {
+    id: "chefcat",
+    name: "大廚貓貓",
+    image: img5,
+    isGif: false,
+    type: "精靈",
+    desc: "身穿白色廚師服的灰貓，料理魔法一流",
+  },
+];
+
+export const items: Item[] = [
+  {
+    id: "car-license",
+    name: "汽車駕照",
+    image: img6,
+    isGif: false,
+    rarity: "稀有",
+    desc: "Class D 機動車輛駕駛許可證，授權駕駛各種普通汽車",
+  },
+  {
+    id: "forklift-license",
+    name: "叉車駕照",
+    image: img7,
+    isGif: false,
+    rarity: "史詩",
+    desc: "叉車操作員特殊執照，能操控神奇的叉車機械",
+  },
+  {
+    id: "koala-photo",
+    name: "抱樹熊的照片",
+    image: img8,
+    isGif: false,
+    rarity: "傳說",
+    desc: "2025.12.17 珍貴回憶——Liz 抱著可愛無尾熊的珍藏照片",
+  },
+  {
+    id: "sydney-fireworks",
+    name: "Sydney跨年煙火照片",
+    image: img9,
+    isGif: false,
+    rarity: "傳說",
+    desc: "2026.01.01 雪梨跨年煙火絢爛夜景，港灣橋見證新年許願",
+  },
+  {
+    id: "camera",
+    name: "鼻嘎機",
+    image: img10,
+    isGif: false,
+    rarity: "罕見",
+    desc: "淡紫色像素相機，記錄生命中每個美好的瞬間",
+  },
+];
