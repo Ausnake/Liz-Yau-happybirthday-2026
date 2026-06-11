@@ -1,13 +1,18 @@
 import { character } from "../data/gameData";
 
-function StatBar({ label, value, max, color }: { label: string; value: number; max: number; color: string }) {
+function StatBar({ label, eng, value, max, color }: { label: string; eng: string; value: number; max: number; color: string }) {
   const pct = Math.min(100, (value / max) * 100);
   return (
     <div style={{ marginBottom: "10px" }}>
       <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "4px" }}>
-        <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "12px", color: "var(--pixel-muted-foreground)", width: "60px", flexShrink: 0 }}>
-          {label}
-        </span>
+        <div style={{ width: "68px", flexShrink: 0, display: "flex", flexDirection: "column", gap: "2px" }}>
+          <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "12px", color: "var(--pixel-muted-foreground)" }}>
+            {label}
+          </span>
+          <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "8px", color: color, opacity: 0.8 }}>
+            {eng}
+          </span>
+        </div>
         <div className="stat-bar-container" style={{ flex: 1 }}>
           <div
             className="stat-bar-fill"
@@ -147,7 +152,7 @@ export default function CharacterPanel() {
             {/* Stats */}
             <div>
               {c.stats.map((stat) => (
-                <StatBar key={stat.label} {...stat} />
+                <StatBar key={stat.label} label={stat.label} eng={stat.eng} value={stat.value} max={stat.max} color={stat.color} />
               ))}
             </div>
           </div>

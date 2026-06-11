@@ -15,7 +15,7 @@ export interface Character {
   hp: number;
   maxHp: number;
   image: string;
-  stats: { label: string; value: number; max: number; color: string }[];
+  stats: { label: string; eng: string; value: number; max: number; color: string }[];
   class: string;
   title: string;
 }
@@ -47,11 +47,11 @@ export const character: Character = {
   class: "冒險者",
   title: "★ 毛茸茸夥伴收藏家 ★",
   stats: [
-    { label: "治癒", value: 99, max: 100, color: "#e87e7e" },
-    { label: "勇氣", value: 85, max: 100, color: "#7ec87e" },
-    { label: "智慧", value: 90, max: 100, color: "#7eaee8" },
-    { label: "創意", value: 85, max: 100, color: "#f4a7c7" },
-    { label: "幸運", value: 95, max: 100, color: "#f5d76e" },
+    { label: "治癒", eng: "HEAL", value: 99, max: 100, color: "#e87e7e" },
+    { label: "勇氣", eng: "BRAV", value: 85, max: 100, color: "#7ec87e" },
+    { label: "智慧", eng: "WIS",  value: 90, max: 100, color: "#7eaee8" },
+    { label: "創意", eng: "CREA", value: 85, max: 100, color: "#f4a7c7" },
+    { label: "幸運", eng: "LUCK", value: 95, max: 100, color: "#f5d76e" },
   ],
 };
 
