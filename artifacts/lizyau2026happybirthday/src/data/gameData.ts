@@ -8,6 +8,10 @@ import img7 from "@assets/7_1781102979534.jpg";
 import img8 from "@assets/8_1781102979534.jpg";
 import img9 from "@assets/9_1781102979534.jpg";
 import img10 from "@assets/10_1781102979534.jpg";
+import imgGem from "@assets/1_1781186247542.jpg";
+import imgChip from "@assets/2_1781186247543.jpg";
+import imgTicket from "@assets/3_1781186247544.jpg";
+import imgKoala from "@assets/4_1781186247544.jpg";
 
 export interface Character {
   name: string;
@@ -133,5 +137,37 @@ export const items: Item[] = [
     isGif: false,
     rarity: "罕見",
     desc: "淡紫色像素相機，記錄生命中每個美好的瞬間",
+  },
+  {
+    id: "gem",
+    name: "南十字寶石",
+    image: imgGem,
+    isGif: false,
+    rarity: "史詩",
+    desc: "探索南半球地圖有機率獲得的限定道具，寶石裡的南十字星閃閃發光",
+  },
+  {
+    id: "chip",
+    name: "幸運籌碼",
+    image: imgChip,
+    isGif: false,
+    rarity: "史詩",
+    desc: "在賭場中進行遊戲時 幸運值增強5%",
+  },
+  {
+    id: "ticket",
+    name: "郵輪船票 2 張",
+    image: imgTicket,
+    isGif: false,
+    rarity: "稀有",
+    desc: "通往豪華郵輪旅行的雙人船票",
+  },
+  {
+    id: "koala-baby",
+    name: "睡覺的樹熊寶寶",
+    image: imgKoala,
+    isGif: false,
+    rarity: "傳說",
+    desc: "解鎖「抱樹熊」成就後，有極小機率獲得",
   },
 ];
