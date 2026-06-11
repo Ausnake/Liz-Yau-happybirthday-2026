@@ -5,7 +5,7 @@ function StatBar({ label, value, max, color }: { label: string; value: number; m
   return (
     <div style={{ marginBottom: "10px" }}>
       <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "4px" }}>
-        <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "10px", color: "var(--pixel-muted-foreground)", width: "32px", flexShrink: 0 }}>
+        <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "10px", color: "var(--pixel-muted-foreground)", width: "52px", flexShrink: 0 }}>
           {label}
         </span>
         <div className="stat-bar-container" style={{ flex: 1 }}>

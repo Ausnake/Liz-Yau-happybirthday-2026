@@ -66,7 +66,7 @@ function Header() {
         letterSpacing: "3px",
         marginBottom: "16px",
       }}>
-        RPG CHARACTER PROFILE
+        CHARACTER PROFILE
       </div>
 
       {/* Decorative divider */}

@@ -44,14 +44,14 @@ export const character: Character = {
   hp: 100,
   maxHp: 100,
   image: img1,
-  class: "冒險家",
-  title: "★ 多重駕照持有者 ★",
+  class: "冒險者",
+  title: "★ 毛茸茸夥伴收藏家 ★",
   stats: [
-    { label: "STR", value: 88, max: 100, color: "#e87e7e" },
-    { label: "DEX", value: 75, max: 100, color: "#7ec87e" },
-    { label: "INT", value: 92, max: 100, color: "#7eaee8" },
-    { label: "CHR", value: 95, max: 100, color: "#f4a7c7" },
-    { label: "LCK", value: 80, max: 100, color: "#f5d76e" },
+    { label: "治癒", value: 99, max: 100, color: "#e87e7e" },
+    { label: "勇氣", value: 85, max: 100, color: "#7ec87e" },
+    { label: "智慧", value: 90, max: 100, color: "#7eaee8" },
+    { label: "創意", value: 85, max: 100, color: "#f4a7c7" },
+    { label: "幸運", value: 95, max: 100, color: "#f5d76e" },
   ],
 };
 
