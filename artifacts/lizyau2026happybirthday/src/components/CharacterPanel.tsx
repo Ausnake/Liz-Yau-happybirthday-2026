@@ -5,7 +5,7 @@ function StatBar({ label, value, max, color }: { label: string; value: number; m
   return (
     <div style={{ marginBottom: "10px" }}>
       <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "4px" }}>
-        <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "10px", color: "var(--pixel-muted-foreground)", width: "52px", flexShrink: 0 }}>
+        <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "12px", color: "var(--pixel-muted-foreground)", width: "60px", flexShrink: 0 }}>
           {label}
         </span>
         <div className="stat-bar-container" style={{ flex: 1 }}>
@@ -98,18 +98,18 @@ export default function CharacterPanel() {
             </div>
             <div style={{
               fontFamily: "'Press Start 2P', monospace",
-              fontSize: "9px",
+              fontSize: "12px",
               color: "var(--pixel-pink-dark)",
-              marginBottom: "4px",
+              marginBottom: "6px",
             }}>
               {c.class}
             </div>
             <div style={{
               fontFamily: "'Press Start 2P', monospace",
-              fontSize: "8px",
+              fontSize: "11px",
               color: "var(--pixel-lavender-dark)",
               marginBottom: "14px",
-              lineHeight: 1.7,
+              lineHeight: 1.8,
             }}>
               {c.title}
             </div>
