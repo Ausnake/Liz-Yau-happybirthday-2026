@@ -23,7 +23,7 @@ export default function ItemPanel() {
       <div className="pixel-panel" style={{ padding: 0, overflow: "hidden" }}>
         <div className="pixel-title-bar" style={{ display: "flex", alignItems: "center" }}>
           <span>◆ INVENTORY BAG</span>
-          <span style={{ marginLeft: "auto", fontSize: "8px", color: "var(--pixel-gold)" }}>{items.length}/16 SLOTS</span>
+          <span style={{ marginLeft: "auto", fontSize: "8px", color: "var(--pixel-gold)" }}>{items.length}/10 SLOTS</span>
         </div>
 
         {/* Inventory grid */}
@@ -93,10 +93,10 @@ export default function ItemPanel() {
                       position: "relative",
                       padding: "4px 4px 8px",
                       fontFamily: "'Press Start 2P', monospace",
-                      fontSize: "7px",
+                      fontSize: "9px",
                       color: rarity.text,
                       textAlign: "center",
-                      lineHeight: 1.7,
+                      lineHeight: 1.8,
                       wordBreak: "break-all",
                     }}>
                       {item.name}
@@ -115,7 +115,7 @@ export default function ItemPanel() {
               })}
 
               {/* Empty slots */}
-              {Array.from({ length: 16 - items.length }).map((_, i) => (
+              {Array.from({ length: 10 - items.length }).map((_, i) => (
                 <div
                   key={`empty-${i}`}
                   className="inv-slot"
@@ -156,15 +156,15 @@ export default function ItemPanel() {
             borderTop: "2px solid var(--pixel-lavender)",
             paddingTop: "10px",
             fontFamily: "'Press Start 2P', monospace",
-            fontSize: "9px",
+            fontSize: "11px",
             color: "var(--pixel-mid)",
-            lineHeight: 2.4,
+            lineHeight: 2.6,
           }}>
             {items.map((item) => {
               const rarity = rarityColors[item.rarity] || rarityColors["罕見"];
               return (
                 <div key={item.id} style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-                  <span style={{ color: rarity.text, fontSize: "10px" }}>◆</span>
+                  <span style={{ color: rarity.text, fontSize: "12px" }}>◆</span>
                   <span style={{ color: rarity.text }}>[{item.rarity}]</span>
                   <span>{item.name}</span>
                 </div>

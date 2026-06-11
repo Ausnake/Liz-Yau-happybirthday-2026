@@ -73,7 +73,7 @@ export default function MountPanel() {
               {/* Name */}
               <div style={{
                 fontFamily: "'Press Start 2P', monospace",
-                fontSize: "13px",
+                fontSize: "16px",
                 color: "var(--pixel-purple)",
                 textAlign: "center",
                 textShadow: "1px 1px 0 var(--pixel-lavender)",
@@ -84,10 +84,10 @@ export default function MountPanel() {
               {/* Desc */}
               <div style={{
                 fontFamily: "'Press Start 2P', monospace",
-                fontSize: "8px",
+                fontSize: "10px",
                 color: "var(--pixel-mid)",
                 textAlign: "center",
-                lineHeight: 2,
+                lineHeight: 2.2,
               }}>
                 {mount.desc}
               </div>
