@@ -8,7 +8,7 @@ export default function CompanionsPanel() {
   return (
     <section style={{ marginBottom: "32px" }}>
       <div style={{ display: "flex", alignItems: "center", justifyContent: "center", marginBottom: "16px" }}>
-        <span className="section-diamond" style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "13px", color: "var(--pixel-purple)", textShadow: "2px 2px 0 var(--pixel-lavender)", letterSpacing: "4px" }}>
+        <span className="section-diamond" style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "15px", color: "var(--pixel-purple)", textShadow: "2px 2px 0 var(--pixel-lavender)", letterSpacing: "4px" }}>
           COMPANIONS
         </span>
       </div>
@@ -38,7 +38,7 @@ export default function CompanionsPanel() {
                 border: "2px solid var(--pixel-pink)",
                 padding: "2px 8px",
                 fontFamily: "'Press Start 2P', monospace",
-                fontSize: "7px",
+                fontSize: "9px",
                 color: "white",
                 alignSelf: "flex-start",
                 marginBottom: "4px",
@@ -73,7 +73,7 @@ export default function CompanionsPanel() {
               {/* Name */}
               <div style={{
                 fontFamily: "'Press Start 2P', monospace",
-                fontSize: "10px",
+                fontSize: "13px",
                 color: "var(--pixel-purple)",
                 textAlign: "center",
                 textShadow: "1px 1px 0 var(--pixel-lavender)",
@@ -84,10 +84,10 @@ export default function CompanionsPanel() {
               {/* Desc */}
               <div style={{
                 fontFamily: "'Press Start 2P', monospace",
-                fontSize: "6px",
+                fontSize: "8px",
                 color: "var(--pixel-mid)",
                 textAlign: "center",
-                lineHeight: 1.8,
+                lineHeight: 2,
               }}>
                 {companion.desc}
               </div>
@@ -95,7 +95,7 @@ export default function CompanionsPanel() {
               {/* Click hint */}
               <div style={{
                 fontFamily: "'Press Start 2P', monospace",
-                fontSize: "6px",
+                fontSize: "8px",
                 color: "var(--pixel-pink-dark)",
                 opacity: 0.7,
               }}>

@@ -15,7 +15,7 @@ export default function ItemPanel() {
   return (
     <section style={{ marginBottom: "32px" }}>
       <div style={{ display: "flex", alignItems: "center", justifyContent: "center", marginBottom: "16px" }}>
-        <span className="section-diamond" style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "13px", color: "var(--pixel-purple)", textShadow: "2px 2px 0 var(--pixel-lavender)", letterSpacing: "4px" }}>
+        <span className="section-diamond" style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "15px", color: "var(--pixel-purple)", textShadow: "2px 2px 0 var(--pixel-lavender)", letterSpacing: "4px" }}>
           ITEM
         </span>
       </div>
@@ -91,12 +91,12 @@ export default function ItemPanel() {
                     {/* Name */}
                     <div style={{
                       position: "relative",
-                      padding: "4px 4px 6px",
+                      padding: "4px 4px 8px",
                       fontFamily: "'Press Start 2P', monospace",
-                      fontSize: "5.5px",
+                      fontSize: "7px",
                       color: rarity.text,
                       textAlign: "center",
-                      lineHeight: 1.5,
+                      lineHeight: 1.7,
                       wordBreak: "break-all",
                     }}>
                       {item.name}
@@ -142,7 +142,7 @@ export default function ItemPanel() {
               marginTop: "12px",
               textAlign: "center",
               fontFamily: "'Press Start 2P', monospace",
-              fontSize: "7px",
+              fontSize: "9px",
               color: "rgba(196, 168, 232, 0.5)",
             }}>
               ▶ 點擊道具查看詳情
@@ -156,15 +156,15 @@ export default function ItemPanel() {
             borderTop: "2px solid var(--pixel-lavender)",
             paddingTop: "10px",
             fontFamily: "'Press Start 2P', monospace",
-            fontSize: "7px",
+            fontSize: "9px",
             color: "var(--pixel-mid)",
-            lineHeight: 2.2,
+            lineHeight: 2.4,
           }}>
             {items.map((item) => {
               const rarity = rarityColors[item.rarity] || rarityColors["罕見"];
               return (
                 <div key={item.id} style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-                  <span style={{ color: rarity.text, fontSize: "8px" }}>◆</span>
+                  <span style={{ color: rarity.text, fontSize: "10px" }}>◆</span>
                   <span style={{ color: rarity.text }}>[{item.rarity}]</span>
                   <span>{item.name}</span>
                 </div>

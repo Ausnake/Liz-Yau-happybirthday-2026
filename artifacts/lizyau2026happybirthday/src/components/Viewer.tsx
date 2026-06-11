@@ -83,9 +83,9 @@ export default function Viewer({ image, name, isGif, desc, onClose }: ViewerProp
           <div
             style={{
               fontFamily: "'Press Start 2P', monospace",
-              fontSize: "12px",
+              fontSize: "14px",
               color: "var(--pixel-purple)",
-              marginBottom: "8px",
+              marginBottom: "10px",
               textShadow: "1px 1px 0 var(--pixel-lavender)",
             }}
           >
@@ -95,9 +95,9 @@ export default function Viewer({ image, name, isGif, desc, onClose }: ViewerProp
             <div
               style={{
                 fontFamily: "'Press Start 2P', monospace",
-                fontSize: "8px",
+                fontSize: "9px",
                 color: "var(--pixel-mid)",
-                lineHeight: "1.8",
+                lineHeight: "2",
               }}
             >
               {desc}

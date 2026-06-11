@@ -50,10 +50,10 @@ function Header() {
       {/* Title */}
       <div style={{
         fontFamily: "'Press Start 2P', monospace",
-        fontSize: "clamp(16px, 4vw, 26px)",
+        fontSize: "clamp(20px, 5vw, 30px)",
         color: "var(--pixel-purple)",
         textShadow: "3px 3px 0 var(--pixel-lavender), 6px 6px 0 rgba(107, 74, 140, 0.2)",
-        marginBottom: "8px",
+        marginBottom: "10px",
         letterSpacing: "4px",
       }}>
         ★ LIZ YAU ★
@@ -61,7 +61,7 @@ function Header() {
 
       <div style={{
         fontFamily: "'Press Start 2P', monospace",
-        fontSize: "9px",
+        fontSize: "11px",
         color: "var(--pixel-pink-dark)",
         letterSpacing: "3px",
         marginBottom: "16px",
@@ -79,7 +79,7 @@ function Header() {
       }}>
         <div style={{ height: "2px", width: "60px", background: "linear-gradient(90deg, transparent, var(--pixel-lavender))" }} />
         <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "10px", color: "var(--pixel-gold)" }}>♡</span>
-        <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "8px", color: "var(--pixel-lavender-dark)" }}>HAPPY 29TH BIRTHDAY</span>
+        <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "10px", color: "var(--pixel-lavender-dark)" }}>HAPPY 29TH BIRTHDAY</span>
         <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "10px", color: "var(--pixel-gold)" }}>♡</span>
         <div style={{ height: "2px", width: "60px", background: "linear-gradient(90deg, var(--pixel-lavender), transparent)" }} />
       </div>
@@ -96,12 +96,12 @@ function Footer() {
     }}>
       <div style={{
         fontFamily: "'Press Start 2P', monospace",
-        fontSize: "7px",
+        fontSize: "9px",
         color: "var(--pixel-lavender-dark)",
         lineHeight: 2.5,
       }}>
         <div>♡ ♡ ♡ LIYAU BIRTHDAY SPECIAL ♡ ♡ ♡</div>
-        <div style={{ fontSize: "6px", color: "var(--pixel-muted)", marginTop: "4px" }}>
+        <div style={{ fontSize: "8px", color: "var(--pixel-muted)", marginTop: "4px" }}>
           JULY 8, 1997 — LV.29 ANNIVERSARY EDITION
         </div>
       </div>

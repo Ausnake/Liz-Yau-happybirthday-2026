@@ -5,7 +5,7 @@ function StatBar({ label, value, max, color }: { label: string; value: number; m
   return (
     <div style={{ marginBottom: "10px" }}>
       <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "4px" }}>
-        <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "8px", color: "var(--pixel-muted-foreground)", width: "28px", flexShrink: 0 }}>
+        <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "10px", color: "var(--pixel-muted-foreground)", width: "32px", flexShrink: 0 }}>
           {label}
         </span>
         <div className="stat-bar-container" style={{ flex: 1 }}>
@@ -14,7 +14,7 @@ function StatBar({ label, value, max, color }: { label: string; value: number; m
             style={{ width: `${pct}%`, background: `linear-gradient(90deg, ${color}, ${color}dd)` }}
           />
         </div>
-        <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "7px", color: color, width: "28px", textAlign: "right", flexShrink: 0 }}>
+        <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "9px", color: color, width: "28px", textAlign: "right", flexShrink: 0 }}>
           {value}
         </span>
       </div>
@@ -30,7 +30,7 @@ export default function CharacterPanel() {
     <section style={{ marginBottom: "32px" }}>
       {/* Section header */}
       <div style={{ display: "flex", alignItems: "center", justifyContent: "center", marginBottom: "16px" }}>
-        <span className="section-diamond" style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "13px", color: "var(--pixel-purple)", textShadow: "2px 2px 0 var(--pixel-lavender)", letterSpacing: "4px" }}>
+        <span className="section-diamond" style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "15px", color: "var(--pixel-purple)", textShadow: "2px 2px 0 var(--pixel-lavender)", letterSpacing: "4px" }}>
           CHARACTER
         </span>
       </div>
@@ -89,27 +89,27 @@ export default function CharacterPanel() {
             {/* Name */}
             <div style={{
               fontFamily: "'Press Start 2P', monospace",
-              fontSize: "14px",
+              fontSize: "17px",
               color: "var(--pixel-purple)",
               textShadow: "2px 2px 0 var(--pixel-lavender)",
-              marginBottom: "4px",
+              marginBottom: "6px",
             }}>
               {c.name}
             </div>
             <div style={{
               fontFamily: "'Press Start 2P', monospace",
-              fontSize: "7px",
+              fontSize: "9px",
               color: "var(--pixel-pink-dark)",
-              marginBottom: "2px",
+              marginBottom: "4px",
             }}>
               {c.class}
             </div>
             <div style={{
               fontFamily: "'Press Start 2P', monospace",
-              fontSize: "6px",
+              fontSize: "8px",
               color: "var(--pixel-lavender-dark)",
               marginBottom: "14px",
-              lineHeight: 1.6,
+              lineHeight: 1.7,
             }}>
               {c.title}
             </div>
@@ -117,8 +117,8 @@ export default function CharacterPanel() {
             {/* HP Bar */}
             <div style={{ marginBottom: "14px" }}>
               <div style={{ display: "flex", justifyContent: "space-between", marginBottom: "4px" }}>
-                <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "8px", color: "var(--pixel-green)" }}>HP</span>
-                <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "8px", color: "var(--pixel-green)" }}>{c.hp}/{c.maxHp}</span>
+                <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "10px", color: "var(--pixel-green)" }}>HP</span>
+                <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "10px", color: "var(--pixel-green)" }}>{c.hp}/{c.maxHp}</span>
               </div>
               <div className="hp-bar-container animate-hp-pulse">
                 <div className="hp-bar-fill" style={{ width: `${hpPct}%` }} />
@@ -133,13 +133,13 @@ export default function CharacterPanel() {
             }}>
               <span style={{
                 position: "absolute",
-                top: "-8px",
+                top: "-9px",
                 left: "50%",
                 transform: "translateX(-50%)",
                 background: "var(--pixel-cream)",
                 padding: "0 6px",
                 fontFamily: "'Press Start 2P', monospace",
-                fontSize: "7px",
+                fontSize: "9px",
                 color: "var(--pixel-lavender-dark)",
               }}>STATS</span>
             </div>
@@ -162,7 +162,7 @@ export default function CharacterPanel() {
           alignItems: "center",
           gap: "8px",
         }}>
-          <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "7px", color: "var(--pixel-mid)", lineHeight: 1.8 }}>
+          <span style={{ fontFamily: "'Press Start 2P', monospace", fontSize: "9px", color: "var(--pixel-mid)", lineHeight: 2 }}>
             ♡ 生日快樂！今天是 Liz 的第 29 次升級！繼續冒險吧！♡
           </span>
         </div>
