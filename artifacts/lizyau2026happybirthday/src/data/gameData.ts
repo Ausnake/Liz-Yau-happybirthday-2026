@@ -66,7 +66,7 @@ export const mounts: Creature[] = [
     image: img2,
     isGif: false,
     type: "坐騎",
-    desc: "圓滾滾的小鳥夥伴，載著主人飛翔於像素天際",
+    desc: "圓滾滾的雪枝妖精，載著主人飛翔於天際",
   },
   {
     id: "baobao",
@@ -93,7 +93,7 @@ export const companions: Creature[] = [
     image: img5,
     isGif: false,
     type: "精靈",
-    desc: "身穿白色廚師服的灰貓，料理魔法一流",
+    desc: "身穿白色廚師服的灰色貓貓，料理技術一流，擁有神秘的肉球魔法",
   },
 ];
 
@@ -104,7 +104,7 @@ export const items: Item[] = [
     image: img6,
     isGif: false,
     rarity: "稀有",
-    desc: "Class D 機動車輛駕駛許可證，授權駕駛各種普通汽車",
+    desc: "機動車輛駕駛許可證，授權駕駛各種普通汽車",
   },
   {
     id: "forklift-license",
@@ -128,7 +128,7 @@ export const items: Item[] = [
     image: img9,
     isGif: false,
     rarity: "傳說",
-    desc: "2026.01.01 雪梨跨年煙火絢爛夜景，港灣橋見證新年許願",
+    desc: "2026.01.01 雪梨跨年煙火的絢爛夜景",
   },
   {
     id: "camera",
@@ -136,7 +136,7 @@ export const items: Item[] = [
     image: img10,
     isGif: false,
     rarity: "罕見",
-    desc: "淡紫色像素相機，記錄生命中每個美好的瞬間",
+    desc: "淡紫色迷你相機，記錄生命中每個美好的瞬間",
   },
   {
     id: "gem",
