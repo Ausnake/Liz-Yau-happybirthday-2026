@@ -124,7 +124,7 @@ export const items: Item[] = [
   },
   {
     id: "sydney-fireworks",
-    name: "Sydney跨年煙火照片",
+    name: "雪梨跨年煙火照片",
     image: img9,
     isGif: false,
     rarity: "傳說",
@@ -164,10 +164,10 @@ export const items: Item[] = [
   },
   {
     id: "koala-baby",
-    name: "睡覺的樹熊寶寶",
+    name: "樹熊寶寶",
     image: imgKoala,
     isGif: false,
-    rarity: "傳說",
+    rarity: "史詩",
     desc: "解鎖「抱樹熊」成就後，有極小機率獲得",
   },
 ];

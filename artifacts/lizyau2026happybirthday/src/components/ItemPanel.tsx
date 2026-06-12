@@ -9,6 +9,13 @@ const rarityColors: Record<string, { bg: string; border: string; text: string }>
   "傳說": { bg: "#3a2a00", border: "#f5d76e", text: "#f5d76e" },
 };
 
+const rarityLabel: Record<string, string> = {
+  "罕見": "R",
+  "稀有": "SR",
+  "史詩": "SSR",
+  "傳說": "UR",
+};
+
 export default function ItemPanel() {
   const [viewing, setViewing] = useState<(typeof items)[0] | null>(null);
 
@@ -165,7 +172,7 @@ export default function ItemPanel() {
               return (
                 <div key={item.id} style={{ display: "flex", alignItems: "center", gap: "8px" }}>
                   <span style={{ color: rarity.text, fontSize: "12px" }}>◆</span>
-                  <span style={{ color: rarity.text }}>[{item.rarity}]</span>
+                  <span style={{ color: rarity.text }}>[{rarityLabel[item.rarity] ?? item.rarity}]</span>
                   <span>{item.name}</span>
                 </div>
               );
