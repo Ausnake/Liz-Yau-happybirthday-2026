@@ -5,9 +5,12 @@ interface RarityTheme {
   darkBg: string;
   lightBg: string;
   text: string;
+  labelText: string;
   glow: string;
   shadow: string;
 }
+
+const PIXEL_OUTLINE = "-1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000";
 
 const rarityThemes: Record<string, RarityTheme> = {
   "罕見": {
@@ -15,6 +18,7 @@ const rarityThemes: Record<string, RarityTheme> = {
     darkBg: "linear-gradient(135deg, #0f2a0f, #0a1a0a)",
     lightBg: "linear-gradient(135deg, #eaf7ea, #d4f0d4)",
     text: "#3a8a3a",
+    labelText: "#0a2a0a",
     glow: "rgba(126, 200, 126, 0.45)",
     shadow: "rgba(40, 100, 40, 0.4)",
   },
@@ -23,6 +27,7 @@ const rarityThemes: Record<string, RarityTheme> = {
     darkBg: "linear-gradient(135deg, #0f1a2e, #090f1e)",
     lightBg: "linear-gradient(135deg, #eaf0fc, #d4e4f8)",
     text: "#2a5fa8",
+    labelText: "#0a1a3a",
     glow: "rgba(126, 174, 232, 0.45)",
     shadow: "rgba(30, 60, 120, 0.4)",
   },
@@ -31,6 +36,7 @@ const rarityThemes: Record<string, RarityTheme> = {
     darkBg: "linear-gradient(135deg, #2a1540, #1a0c2e)",
     lightBg: "linear-gradient(135deg, #fdf4ff, #f0e1ff)",
     text: "#7a3aaa",
+    labelText: "#2a0a4a",
     glow: "rgba(196, 126, 232, 0.45)",
     shadow: "rgba(107, 74, 140, 0.4)",
   },
@@ -39,6 +45,7 @@ const rarityThemes: Record<string, RarityTheme> = {
     darkBg: "linear-gradient(135deg, #2a1f00, #1a1200)",
     lightBg: "linear-gradient(135deg, #fffbe8, #fdf0c0)",
     text: "#a07800",
+    labelText: "#3a2600",
     glow: "rgba(245, 215, 110, 0.5)",
     shadow: "rgba(140, 100, 0, 0.45)",
   },
@@ -183,11 +190,15 @@ export default function Viewer({ image, name, isGif, desc, rarity = "史詩", on
             display: "inline-block",
             fontFamily: "'Press Start 2P', monospace",
             fontSize: "8px",
-            color: theme.border,
+            color: theme.labelText,
             border: `2px solid ${theme.border}`,
-            padding: "3px 8px",
+            borderBottom: `3px solid ${theme.labelText}55`,
+            padding: "3px 10px",
             marginBottom: "10px",
-            background: `${theme.border}18`,
+            background: `${theme.border}40`,
+            textShadow: "none",
+            letterSpacing: "1px",
+            boxShadow: `inset 0 -2px 0 ${theme.labelText}22`,
           }}>
             {rarity === "罕見" ? "R" : rarity === "稀有" ? "SR" : rarity === "史詩" ? "SSR" : rarity === "傳說" ? "UR" : rarity}
           </div>

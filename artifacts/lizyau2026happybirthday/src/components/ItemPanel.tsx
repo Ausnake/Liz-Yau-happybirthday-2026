@@ -2,11 +2,11 @@ import { useState } from "react";
 import { items } from "../data/gameData";
 import Viewer from "./Viewer";
 
-const rarityColors: Record<string, { bg: string; border: string; text: string }> = {
-  "罕見": { bg: "#1a3a1a", border: "#7ec87e", text: "#7ec87e" },
-  "稀有": { bg: "#1a1a3a", border: "#7eaee8", text: "#7eaee8" },
-  "史詩": { bg: "#2a1a3a", border: "#c47ee8", text: "#c47ee8" },
-  "傳說": { bg: "#3a2a00", border: "#f5d76e", text: "#f5d76e" },
+const rarityColors: Record<string, { bg: string; border: string; text: string; darkText: string }> = {
+  "罕見": { bg: "#1a3a1a", border: "#7ec87e", text: "#7ec87e", darkText: "#0a2a0a" },
+  "稀有": { bg: "#1a1a3a", border: "#7eaee8", text: "#7eaee8", darkText: "#0a1a3a" },
+  "史詩": { bg: "#2a1a3a", border: "#c47ee8", text: "#c47ee8", darkText: "#2a0a4a" },
+  "傳說": { bg: "#3a2a00", border: "#f5d76e", text: "#f5d76e", darkText: "#3a2600" },
 };
 
 const rarityLabel: Record<string, string> = {
@@ -171,8 +171,17 @@ export default function ItemPanel() {
               const rarity = rarityColors[item.rarity] || rarityColors["罕見"];
               return (
                 <div key={item.id} style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-                  <span style={{ color: rarity.text, fontSize: "12px" }}>◆</span>
-                  <span style={{ color: rarity.text }}>[{rarityLabel[item.rarity] ?? item.rarity}]</span>
+                  <span style={{ color: rarity.border, fontSize: "12px" }}>◆</span>
+                  <span style={{
+                    color: rarity.darkText,
+                    background: `${rarity.border}40`,
+                    border: `2px solid ${rarity.border}`,
+                    padding: "1px 6px",
+                    fontSize: "9px",
+                    letterSpacing: "1px",
+                  }}>
+                    {rarityLabel[item.rarity] ?? item.rarity}
+                  </span>
                   <span>{item.name}</span>
                 </div>
               );
