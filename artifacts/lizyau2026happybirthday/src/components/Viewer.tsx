@@ -97,11 +97,21 @@ export default function Viewer({ image, name, isGif, desc, rarity = "史詩", on
             display: "flex",
             alignItems: "center",
             justifyContent: "space-between",
-            background: `linear-gradient(90deg, ${theme.border}cc, ${theme.border}88)`,
+            background: `linear-gradient(90deg, rgba(0,0,0,0.55), rgba(0,0,0,0.35)), linear-gradient(90deg, ${theme.border}cc, ${theme.border}88)`,
             borderBottom: `3px solid ${theme.border}`,
           }}
         >
-          <span style={{ fontSize: "10px", color: "#fff", textShadow: `1px 1px 0 ${theme.shadow}` }}>
+          <span style={{
+            fontSize: "10px",
+            color: "#fff",
+            textShadow: [
+              "-1px -1px 0 #000",
+              "1px -1px 0 #000",
+              "-1px  1px 0 #000",
+              " 1px  1px 0 #000",
+              "0 2px 6px rgba(0,0,0,0.9)",
+            ].join(", "),
+          }}>
             ◆ {name}
           </span>
           <button
@@ -114,6 +124,7 @@ export default function Viewer({ image, name, isGif, desc, rarity = "史詩", on
               borderColor: theme.shadow,
               color: "#111",
               fontWeight: "bold",
+              textShadow: "none",
             }}
           >
             ✕ CLOSE
