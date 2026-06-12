@@ -187,6 +187,7 @@ export default function ItemPanel() {
           name={viewing.name}
           isGif={viewing.isGif}
           desc={viewing.desc}
+          rarity={viewing.rarity}
           onClose={() => setViewing(null)}
         />
       )}
