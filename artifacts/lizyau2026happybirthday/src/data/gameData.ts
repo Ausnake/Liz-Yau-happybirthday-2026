@@ -159,7 +159,7 @@ export const items: Item[] = [
     name: "郵輪船票 2 張",
     image: imgTicket,
     isGif: false,
-    rarity: "稀有",
+    rarity: "罕見",
     desc: "通往豪華郵輪旅行的雙人船票",
   },
   {
