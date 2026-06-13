@@ -116,7 +116,7 @@ export const items: Item[] = [
   },
   {
     id: "koala-photo",
-    name: "抱樹熊的照片",
+    name: "抱無尾熊的照片",
     image: img8,
     isGif: false,
     rarity: "傳說",
@@ -164,10 +164,10 @@ export const items: Item[] = [
   },
   {
     id: "koala-baby",
-    name: "樹熊寶寶",
+    name: "無尾熊寶寶",
     image: imgKoala,
     isGif: false,
     rarity: "史詩",
-    desc: "解鎖「抱樹熊」成就後，有極小機率獲得",
+    desc: "解鎖「抱無尾熊」成就後，有極小機率獲得",
   },
 ];
