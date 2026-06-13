@@ -116,6 +116,7 @@ export default function SpiritsPanel() {
           name={viewing.name}
           isGif={viewing.isGif}
           desc={viewing.desc}
+          label={viewing.type}
           onClose={() => setViewing(null)}
         />
       )}

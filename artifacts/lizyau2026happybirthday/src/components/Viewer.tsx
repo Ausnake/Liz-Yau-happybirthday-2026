@@ -57,10 +57,11 @@ interface ViewerProps {
   isGif: boolean;
   desc?: string;
   rarity?: string;
+  label?: string;
   onClose: () => void;
 }
 
-export default function Viewer({ image, name, isGif, desc, rarity = "史詩", onClose }: ViewerProps) {
+export default function Viewer({ image, name, isGif, desc, rarity = "史詩", label, onClose }: ViewerProps) {
   const theme = rarityThemes[rarity] ?? rarityThemes["史詩"];
 
   const handleKey = useCallback((e: KeyboardEvent) => {
@@ -185,23 +186,30 @@ export default function Viewer({ image, name, isGif, desc, rarity = "史詩", on
 
         {/* Name + desc */}
         <div style={{ padding: "16px 20px", background: theme.lightBg }}>
-          {/* Rarity badge */}
-          <div style={{
-            display: "inline-block",
-            fontFamily: "'Press Start 2P', monospace",
-            fontSize: "8px",
-            color: theme.labelText,
-            border: `2px solid ${theme.border}`,
-            borderBottom: `3px solid ${theme.labelText}55`,
-            padding: "3px 10px",
-            marginBottom: "10px",
-            background: `${theme.border}40`,
-            textShadow: "none",
-            letterSpacing: "1px",
-            boxShadow: `inset 0 -2px 0 ${theme.labelText}22`,
-          }}>
-            {rarity === "罕見" ? "R" : rarity === "稀有" ? "SR" : rarity === "史詩" ? "SSR" : rarity === "傳說" ? "UR" : rarity}
-          </div>
+          {/* Badge */}
+          {(label || rarity) && (
+            <div style={{
+              display: "inline-block",
+              fontFamily: "'Press Start 2P', monospace",
+              fontSize: "8px",
+              color: label ? theme.text : theme.labelText,
+              border: `2px solid ${theme.border}`,
+              borderBottom: `3px solid ${theme.border}88`,
+              padding: "3px 10px",
+              marginBottom: "10px",
+              background: `${theme.border}40`,
+              letterSpacing: "1px",
+              boxShadow: `inset 0 -2px 0 ${theme.labelText}22`,
+            }}>
+              {label
+                ? label
+                : rarity === "罕見" ? "R"
+                : rarity === "稀有" ? "SR"
+                : rarity === "史詩" ? "SSR"
+                : rarity === "傳說" ? "UR"
+                : rarity}
+            </div>
+          )}
 
           <div
             style={{
