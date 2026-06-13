@@ -65,7 +65,7 @@ export const mounts: Creature[] = [
     name: "球球",
     image: img2,
     isGif: false,
-    type: "坐騎",
+    type: "精靈",
     desc: "圓滾滾的雪枝妖精，載著主人飛翔於天際",
   },
   {
@@ -73,7 +73,7 @@ export const mounts: Creature[] = [
     name: "包包",
     image: img3,
     isGif: false,
-    type: "坐騎",
+    type: "精靈",
     desc: "黑白花紋的豚鼠夥伴，奔跑速度出乎意料地快",
   },
 ];

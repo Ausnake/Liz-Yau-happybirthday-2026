@@ -28,7 +28,6 @@ export default function SpiritsPanel() {
           gap: "20px",
         }}>
           {allSpirits.map((spirit) => {
-            const isMount = spirit.type === "坐騎";
             return (
               <div
                 key={spirit.id}
@@ -38,8 +37,8 @@ export default function SpiritsPanel() {
               >
                 {/* Type badge */}
                 <div style={{
-                  background: isMount ? "var(--pixel-lavender-dark)" : "var(--pixel-pink-dark)",
-                  border: isMount ? "2px solid var(--pixel-purple)" : "2px solid var(--pixel-pink)",
+                  background: "var(--pixel-pink-dark)",
+                  border: "2px solid var(--pixel-pink)",
                   padding: "2px 8px",
                   fontFamily: "'Press Start 2P', monospace",
                   fontSize: "9px",
@@ -52,10 +51,8 @@ export default function SpiritsPanel() {
 
                 {/* Image */}
                 <div style={{
-                  background: isMount
-                    ? "linear-gradient(135deg, #e8d8f8, #d0b8f0)"
-                    : "linear-gradient(135deg, #e8f0f8, #d0e0f0)",
-                  border: isMount ? "3px solid var(--pixel-lavender)" : "3px solid var(--pixel-blue)",
+                  background: "linear-gradient(135deg, #e8f0f8, #d0e0f0)",
+                  border: "3px solid var(--pixel-blue)",
                   width: "120px",
                   height: "120px",
                   display: "flex",
@@ -66,7 +63,7 @@ export default function SpiritsPanel() {
                   <img
                     src={spirit.image}
                     alt={spirit.name}
-                    className={`creature-img ${spirit.isGif ? "" : isMount ? "animate-pixel-idle animate-pixel-glow" : "animate-pixel-float animate-pixel-glow-blue"}`}
+                    className={`creature-img ${spirit.isGif ? "" : "animate-pixel-float animate-pixel-glow-blue"}`}
                     style={{
                       width: "100px",
                       height: "100px",
