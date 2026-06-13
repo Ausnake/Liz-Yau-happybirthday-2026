@@ -1,6 +1,5 @@
 import CharacterPanel from "./components/CharacterPanel";
-import MountPanel from "./components/MountPanel";
-import CompanionsPanel from "./components/CompanionsPanel";
+import SpiritsPanel from "./components/SpiritsPanel";
 import ItemPanel from "./components/ItemPanel";
 
 function PixelStars() {
@@ -133,8 +132,7 @@ export default function App() {
 
         <main>
           <CharacterPanel />
-          <MountPanel />
-          <CompanionsPanel />
+          <SpiritsPanel />
           <ItemPanel />
         </main>
 
