@@ -1,6 +1,6 @@
 import img1 from "@assets/1_1781102979533.jpg";
 import img2 from "@assets/2_1781102979533.jpg";
-import img3 from "@assets/3_1781102979533.jpg";
+import img3 from "@assets/b_1781688248663.jpg";
 import img4 from "@assets/4_1781102979533.jpg";
 import img5 from "@assets/5_1781102979534.jpg";
 import img6 from "@assets/1_1781267234113.jpg";
