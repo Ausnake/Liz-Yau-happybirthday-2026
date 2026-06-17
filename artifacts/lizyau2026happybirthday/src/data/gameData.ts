@@ -12,6 +12,7 @@ import imgGem from "@assets/1_1781186247542.jpg";
 import imgChip from "@assets/2_1781186247543.jpg";
 import imgTicket from "@assets/3_1781186247544.jpg";
 import imgKoala from "@assets/4_1781186247544.jpg";
+import imgSkirt from "@assets/sk_1781689080462.jpg";
 
 export interface Character {
   name: string;
@@ -161,5 +162,13 @@ export const items: Item[] = [
     isGif: false,
     rarity: "史詩",
     desc: "解鎖「抱無尾熊」成就後，有極小機率獲得",
+  },
+  {
+    id: "skirt-coupon",
+    name: "漂亮裙裙兌換券",
+    image: imgSkirt,
+    isGif: false,
+    rarity: "稀有",
+    desc: "憑此券可免費在服裝商店兌換一套漂亮裙裙套裝",
   },
 ];
