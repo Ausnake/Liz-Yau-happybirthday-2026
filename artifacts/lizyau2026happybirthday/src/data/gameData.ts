@@ -80,14 +80,6 @@ export const mounts: Creature[] = [
 
 export const companions: Creature[] = [
   {
-    id: "bigear",
-    name: "大耳狗",
-    image: img4,
-    isGif: false,
-    type: "精靈",
-    desc: "藍白色的夢幻小狗，耳朵超大，帶來好運與魔力",
-  },
-  {
     id: "chefcat",
     name: "大廚貓貓",
     image: img5,
