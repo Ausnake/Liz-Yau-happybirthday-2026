@@ -30,7 +30,7 @@ export default function ItemPanel() {
       <div className="pixel-panel" style={{ padding: 0, overflow: "hidden" }}>
         <div className="pixel-title-bar" style={{ display: "flex", alignItems: "center" }}>
           <span>◆ INVENTORY BAG</span>
-          <span style={{ marginLeft: "auto", fontSize: "8px", color: "var(--pixel-gold)" }}>{items.length}/12 SLOTS</span>
+          <span style={{ marginLeft: "auto", fontSize: "8px", color: "var(--pixel-gold)" }}>{items.length}/13 SLOTS</span>
         </div>
 
         {/* Inventory grid */}
@@ -122,7 +122,7 @@ export default function ItemPanel() {
               })}
 
               {/* Empty slots */}
-              {Array.from({ length: 12 - items.length }).map((_, i) => (
+              {Array.from({ length: 13 - items.length }).map((_, i) => (
                 <div
                   key={`empty-${i}`}
                   className="inv-slot"
