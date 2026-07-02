@@ -13,6 +13,7 @@ import imgChip from "@assets/2_1781186247543.jpg";
 import imgTicket from "@assets/3_1781186247544.jpg";
 import imgKoala from "@assets/4_1781186247544.jpg";
 import imgSkirt from "@assets/sk_1781689080462.jpg";
+import imgBroom from "@assets/LINE_ALBUM_Liz的可愛小島_260702_1_1782990088306.jpg";
 
 export interface Character {
   name: string;
@@ -170,5 +171,13 @@ export const items: Item[] = [
     isGif: false,
     rarity: "稀有",
     desc: "憑此券可免費在服裝商店兌換一套漂亮裙裙套裝",
+  },
+  {
+    id: "magic-broom",
+    name: "魔法掃把",
+    image: imgBroom,
+    isGif: false,
+    rarity: "稀有",
+    desc: "用心感受，也許就能飛起來！",
   },
 ];
